@@ -111,7 +111,7 @@ if st.button("Predict", key="predict_button"):
     
     # Plot Future Predictions (the actual forecast)
     ax.plot(forecast_dates, forecast_prices, 
-            label="Future Forecast", linestyle='dashed', color='#EB984E', linewidth=3)
+            label="Future Forecast", linestyle='dashed', color="#944B0A", linewidth=3)
     
     ax.set_title("Gold Price Prediction", fontsize=16)
     ax.set_xlabel("Date")
